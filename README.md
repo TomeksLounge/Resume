@@ -22,6 +22,7 @@ During my free time I enjoy tinkering with computers, coding, playing videos gam
 
 **Mercer County Community College**  
 *Associates of Science in Computer Science*  
+
 [Graduate class - 2021]
 
 ---
@@ -30,10 +31,12 @@ During my free time I enjoy tinkering with computers, coding, playing videos gam
 
 ### Bartender/Corporate Training Liaison  
 *OnTheBorder, Princeton Nj*  
+
 [2016] - [2026]
 
 ### Residential Electrician  
 *BrightViewElectric llc, Gaptown Pa*  
+
 [2022] - [2024]
 - Specialized in newly built custom home full electrical rough-ins and finals for 50-60 homes.
 
