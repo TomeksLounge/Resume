@@ -15,7 +15,7 @@ During my free time I enjoy tinkering with computers, coding, playing videos gam
 
 ## EDUCATION
 
-*Lawrence Township Highschool*
+**Lawrence Township Highschool**
 [Graduate class - 2015]
 
 **Mercer County Community College**  
