@@ -18,14 +18,14 @@ During my free time I enjoy tinkering with computers, coding, playing videos gam
 
 ## EDUCATION
 
-**Lawrence Township Highschool**
+**Lawrence Township HighSchool**
 
-[Graduate class - 2015]
+[Graduate Class - 2015]
 
 **Mercer County Community College**  
 *Associates of Science in Computer Science*  
 
-[Graduate class - 2021]
+[Graduate Class - 2021]
 
 ---
 
@@ -34,7 +34,7 @@ During my free time I enjoy tinkering with computers, coding, playing videos gam
 ### Server
 *OldTownPub, Bordentown NJ*
 
-[2026-Present]
+[2026] - [Present]
 
 ### Bartender/Corporate Training Liaison  
 *OnTheBorder, Princeton Nj*  
