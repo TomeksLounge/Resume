@@ -25,7 +25,7 @@ During my free time I enjoy tinkering with computers, coding, playing videos gam
 
 ## PROFESSIONAL EXPERIENCE
 
-### Bartender/Corporate training liaison  
+### Bartender/Corporate Training Liaison  
 *OnTheBorder, Princeton Nj*  
 [2016] - [2026]
 
