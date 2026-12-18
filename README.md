@@ -31,6 +31,11 @@ During my free time I enjoy tinkering with computers, coding, playing videos gam
 
 ## PROFESSIONAL EXPERIENCE
 
+### Server
+*OldTownPub, Bordentown NJ*
+
+[2026-Present]
+
 ### Bartender/Corporate Training Liaison  
 *OnTheBorder, Princeton Nj*  
 
