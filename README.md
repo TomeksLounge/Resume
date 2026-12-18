@@ -1,5 +1,7 @@
 # [Tomasz Tara]
+
 [43 Smithfield Ave] | [Lawrence, NJ, 08648]  
+
 [Tomaszztara97@gmail.com] 
 
 [609-630-3346]  
