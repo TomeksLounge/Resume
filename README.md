@@ -10,6 +10,7 @@
 
 Detail-oriented and bilingual professional with a strong background in computer science. Offering a solid foundation in problem-solving, and a commitment to excellence developed through diverse experiences.
 During my free time I enjoy tinkering with computers, coding, playing videos games, and going on adventures.
+
 ---
 
 ## EDUCATION
